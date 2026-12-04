@@ -1,0 +1,6 @@
+numpy>=1.26
+pandas>=2.1
+plotly>=5.20
+streamlit>=1.50
+pytest>=8.0
+# hmmlearn is NOT required: the HMM and forward filter are implemented in regime_lab/hmm.py
